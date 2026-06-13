@@ -1,0 +1,96 @@
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.address`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.address` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.automotive`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.automotive` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.bank`.
+11:23:16 [DEBUG] faker.factory: Specified locale `en_US` is not available for provider `faker.providers.bank`. Locale reset to `en_GB` for this provider.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.barcode`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.barcode` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.color`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.color` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.company`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.company` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.credit_card`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.credit_card` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.currency`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.currency` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.date_time`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.date_time` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.doi` does not feature localization. Specified locale `en_US` is not used for this provider.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.emoji` does not feature localization. Specified locale `en_US` is not used for this provider.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.file` does not feature localization. Specified locale `en_US` is not used for this provider.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.geo`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.geo` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.internet`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.internet` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.isbn`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.isbn` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.job`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.job` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.lorem`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.lorem` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.misc`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.misc` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.passport`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.passport` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.person`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.person` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.phone_number`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.phone_number` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.profile` does not feature localization. Specified locale `en_US` is not used for this provider.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.python` does not feature localization. Specified locale `en_US` is not used for this provider.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.sbn` does not feature localization. Specified locale `en_US` is not used for this provider.
+11:23:16 [DEBUG] faker.factory: Looking for locale `en_US` in provider `faker.providers.ssn`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.ssn` has been localized to `en_US`.
+11:23:16 [DEBUG] faker.factory: Provider `faker.providers.user_agent` does not feature localization. Specified locale `en_US` is not used for this provider.
+11:23:16 [INFO] utils.report_manager: [Report] Created -> C:\Users\Admin\OneDrive\Desktop\ai-qa-automation\reports\Event_Test_Report_2026-06-09_11-23-AM.xlsx
+11:23:16 [DEBUG] asyncio: Using proactor: IocpProactor
+11:23:18 [INFO] conftest: [Auth] Performing fresh login as admin@socs.su.in ...
+11:23:18 [INFO] pages.login_page: [Login] Navigating to https://accreditation.studiumtech.in/login
+11:23:21 [INFO] pages.login_page: [Login] Typing username: admin@socs.su.in
+11:23:23 [INFO] pages.login_page: [Login] Typing password
+11:23:26 [INFO] pages.login_page: [Login] Eye icon clicked
+11:23:27 [INFO] pages.login_page: [Login] Password is now visible – proceeding to submit
+11:23:31 [INFO] pages.login_page: [Login] Login successful – URL: https://accreditation.studiumtech.in/faculty/dashboard
+11:23:31 [INFO] conftest: [Auth] Saved auth state -> C:\Users\Admin\OneDrive\Desktop\ai-qa-automation\auth\auth_state.json
+11:23:39 [INFO] pages.dashboard_page: [Dashboard] Navigated to dashboard: https://accreditation.studiumtech.in/faculty/dashboard
+11:23:41 [INFO] pages.dashboard_page: [Dashboard] App grid opened
+11:23:43 [INFO] pages.dashboard_page: [Dashboard] Opened app: Events
+11:23:43 [INFO] pages.dashboard_page: [Dashboard] Events app opened – URL: https://accreditation.studiumtech.in/faculty/dashboard
+11:23:44 [DEBUG] pages.events_list_page: Navigated to Manage Events
+11:23:44 [INFO] tests.test_core_flow: [FLOW_001] PASS – URL: https://accreditation.studiumtech.in/apps/Events
+11:23:45 [DEBUG] pages.events_list_page: Add New Event modal opened
+11:23:47 [DEBUG] pages.event_form_page: Event name filled: AutoEvent_0609112344
+11:23:50 [DEBUG] pages.event_form_page: DateTime filled: label=Start Date & Time date=15/07/2025 time=09:00 AM
+11:23:53 [DEBUG] pages.event_form_page: DateTime filled: label=End Date & Time date=17/07/2025 time=05:00 PM
+11:23:55 [DEBUG] pages.event_form_page: Selected 'National' from 'Level of Event'
+11:23:57 [DEBUG] pages.event_form_page: Selected 'Offline' from 'Mode of Conduction'
+11:23:59 [DEBUG] pages.event_form_page: Selected 'Workshop' from 'Type of Conduction'
+11:24:00 [DEBUG] pages.event_form_page: Save clicked
+11:24:05 [INFO] tests.test_core_flow: [FLOW_002] PASS – created 'AutoEvent_0609112344'
+11:24:08 [DEBUG] pages.events_list_page: Navigated to Manage Events
+11:24:12 [INFO] pages.events_list_page: Pencil opened inline edit for 'AutoEvent_0609112344'
+11:24:12 [INFO] tests.test_core_flow: [FLOW_003] Pencil outcome: inline
+11:24:15 [DEBUG] pages.events_list_page: Inline name filled: EditedEvent_0609112405
+11:24:17 [DEBUG] pages.events_list_page: Inline selected 'Conference'
+11:24:46 [DEBUG] pages.events_list_page: Inline selected 'International'
+11:24:48 [DEBUG] pages.events_list_page: Inline selected 'Online'
+11:24:50 [INFO] pages.events_list_page: Inline edit save clicked (new_name='EditedEvent_0609112405')
+11:24:50 [INFO] utils.screenshot_helper: [Screenshot] Saved: C:\Users\Admin\OneDrive\Desktop\ai-qa-automation\screenshots\failures\FLOW_003_edit_success_toast_20260609_112450.png
+11:24:55 [DEBUG] pages.events_list_page: Navigated to Manage Events
+11:24:58 [INFO] tests.test_core_flow: [FLOW_003] PASS – edited to 'EditedEvent_0609112405' via inline
+11:25:01 [DEBUG] pages.events_list_page: Navigated to Manage Events
+11:25:05 [INFO] pages.events_list_page: Delete clicked for 'EditedEvent_0609112405'
+11:25:06 [INFO] utils.screenshot_helper: [Screenshot] Saved: C:\Users\Admin\OneDrive\Desktop\ai-qa-automation\screenshots\failures\FLOW_004_delete_confirm_modal_20260609_112506.png
+11:25:07 [INFO] pages.events_list_page: Delete confirmed in dialog
+11:25:08 [INFO] utils.screenshot_helper: [Screenshot] Saved: C:\Users\Admin\OneDrive\Desktop\ai-qa-automation\screenshots\failures\FLOW_004_after_delete_20260609_112508.png
+11:25:08 [INFO] tests.test_core_flow: [FLOW_004] PASS – 'EditedEvent_0609112405' deleted
+11:25:12 [DEBUG] pages.events_list_page: Navigated to Manage Events
+11:25:15 [INFO] utils.screenshot_helper: [Screenshot] Saved: C:\Users\Admin\OneDrive\Desktop\ai-qa-automation\screenshots\failures\FLOW_005_event_not_in_listing_20260609_112515.png
+11:25:16 [INFO] tests.test_core_flow: [FLOW_005] PASS – 'EditedEvent_0609112405' successfully removed
+11:25:16 [INFO] conftest: [Report] Final save -> C:\Users\Admin\OneDrive\Desktop\ai-qa-automation\reports\Event_Test_Report_2026-06-09_11-23-AM.xlsx
+] tests.test_core_flow: [FLOW_004] PASS – 'EditedEvent_0609112405' deleted
+2026-06-09 11:25:12 [DEBUG   ] pages.events_list_page: Navigated to Manage Events
+2026-06-09 11:25:15 [INFO    ] utils.screenshot_helper: [Screenshot] Saved: C:\Users\Admin\OneDrive\Desktop\ai-qa-automation\screenshots\failures\FLOW_005_event_not_in_listing_20260609_112515.png
+2026-06-09 11:25:16 [INFO    ] tests.test_core_flow: [FLOW_005] PASS – 'EditedEvent_0609112405' successfully removed
+2026-06-09 11:25:16 [INFO    ] conftest: [Report] Final save -> C:\Users\Admin\OneDrive\Desktop\ai-qa-automation\reports\Event_Test_Report_2026-06-09_11-23-AM.xlsx
