@@ -1,4 +1,4 @@
-# AI QA Automation Framework - Events Application
+# AI QA Automation Framework - Application
 
 A comprehensive Playwright-based test automation framework for the Events application with Page Object Model, Excel-based test data management, and production-ready error handling.
 
